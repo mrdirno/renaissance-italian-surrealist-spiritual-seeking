@@ -1,0 +1,72 @@
+{
+  "book_id": "renaissance-italian-surrealist-spiritual-seeking",
+  "title": "The Bone Remembers Its Breaking",
+  "tagline": "In a Renaissance Florence where sacred frescoes weep and stolen relics whisper, a thief of intimacies must confront the spiritual attention his crimes have awakened.",
+  "target_words": 66480,
+  "actual_words": 66480,
+  "status": "SEED",
+  "license": "CC0",
+  "themes": [
+    "Sacrilege and Sacred Attention",
+    "Theft of Identity and Essence",
+    "Surreal Perception of Reality",
+    "Spiritual Longing in a Material World"
+  ],
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "The Ochre Tears of Saint Sebastian",
+      "words": 6043
+    },
+    {
+      "ch": 2,
+      "title": "A Pale Scar on the Green Flank",
+      "words": 6043
+    },
+    {
+      "ch": 3,
+      "title": "A Malevolent Sun in the Stillroom",
+      "words": 6043
+    },
+    {
+      "ch": 4,
+      "title": "A Stain on the Twilight",
+      "words": 6043
+    },
+    {
+      "ch": 5,
+      "title": "The Theft of a Name",
+      "words": 6043
+    },
+    {
+      "ch": 6,
+      "title": "The Skeleton's Question",
+      "words": 6043
+    },
+    {
+      "ch": 7,
+      "title": "The Bone Remembers Its Breaking",
+      "words": 6043
+    },
+    {
+      "ch": 8,
+      "title": "The Sentinel and the Sounding Box",
+      "words": 6043
+    },
+    {
+      "ch": 9,
+      "title": "Light Given Body",
+      "words": 6043
+    },
+    {
+      "ch": 10,
+      "title": "The Second Theft",
+      "words": 6043
+    },
+    {
+      "ch": 11,
+      "title": "The First Gift",
+      "words": 6043
+    }
+  ]
+}
